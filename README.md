@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="RubyDNS Cyber Shield Banner" src="https://github.com" />
+<img width="100%" alt="<img width="1672" height="941" alt="RubyDNS Cyberpunk Network Banner" src="https://github.com/user-attachments/assets/5b257f01-bbf4-4a19-974e-dce6f27f29df" />r" src="https://github.com" />
 
 <br/>
 
