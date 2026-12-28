@@ -8,7 +8,7 @@
 **Developed by Ruby Studio**
 
 [![Release](https://shields.io)](https://github.com)
-[![Downloads](https://shields.io)](https://github.com)
+[![Downloads] https://github.com/71s95/RubyDNS/releases/download/v1.0.0/RubyDNS_v1.0.0.zip
 [![Platform](https://shields.io)](#)
 
 [**📥 Hemen İndir (Son Sürüm)**](https://github.com)
