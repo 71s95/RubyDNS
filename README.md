@@ -1,17 +1,13 @@
 <div align="center">
 
-<img width="1672" height="941" alt="RubyDNS Cyber Shield Banner" src="https://github.com/user-attachments/assets/a65c1122-4e54-412e-a8e9-39ab22aedac4" />
+<img width="1672" height="941" alt="RubyDNS Cyber Shield Banner" src="https://github.com/user-attachments/assets/8599f89d-7abd-4cdf-aaa4-7c29648d1e18" />
 
 # 🛡️ RubyDNS
 ### Windows İçin Hızlı, Reklamsız ve Sansürsüz Evrensel Ağ Kontrol Merkezi
 
 **Developed by Ruby Studio**
 
-[![Release](https://shields.io)](https://github.com)
-[![Downloads] https://github.com/71s95/RubyDNS/releases/download/v1.0.0/RubyDNS_v1.0.0.zip
-[![Platform](https://shields.io)](#)
-
-[**📥 Hemen İndir (Son Sürüm)**](https://github.com)
+`Sürüm: v1.0.0` • `Platform: Windows 7 / 8 / 10 / 11` • `Lisans: Ücretsiz`
 
 </div>
 
@@ -47,8 +43,8 @@ Arka planda yalnızca **~1–5 MB RAM** tüketir; 1 GB RAM'e sahip en eski bilgi
 
 ## 📥 Kurulum ve Kullanım
 
-1. [**Releases (Sürümler)**](https://github.com) sayfasından en güncel **`RubyDNS_Setup.exe`** (veya taşınabilir `.zip`) paketini indirin.
-2. Kurulumu tamamlayın ve masaüstündeki kırmızı **R (RubyDNS)** simgesine tıklayarak programı açın.
+1. Sağ taraftaki **Releases (Sürümler)** bölümünden en güncel **`RubyDNS_v1.0.0.zip`** (veya `RubyDNS_Setup.exe`) paketini indirin.
+2. Arşivi klasöre çıkartın (ilk kullanımda `Sertifika_Yukle.bat` dosyasını yönetici olarak çalıştırarak **Ruby Studio** imzasını doğrulayabilirsiniz) ve kırmızı **R (`RubyDNS.exe`)** uygulamasına tıklayın.
 3. İnternet sağlayıcınıza uygun modu seçin; hizmet bir kez aktif edildikten sonra bilgisayarınızı kapatıp açsanız bile koruma otomatik devam eder.
 
 ---
@@ -56,4 +52,3 @@ Arka planda yalnızca **~1–5 MB RAM** tüketir; 1 GB RAM'e sahip en eski bilgi
 <div align="center">
   <sub>Developed by <b>Ruby Studio</b> • Copyright © 2026</sub>
 </div>
-<img width="1672" height="941" alt="RubyDNS Cyber Shield Banner" src="https://github.com/user-attachments/assets/8599f89d-7abd-4cdf-aaa4-7c29648d1e18" />
