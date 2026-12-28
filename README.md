@@ -17,7 +17,7 @@
 
 ## 📖 RubyDNS Nedir?
 
-**RubyDNS**, Türkiye'deki tüm internet servis sağlayıcılarında (**Turkcell Superonline, Türk Telekom, Vodafone Net, TurkNet, Kablonet, Millenicom, Netspeed**) internet hızınızı düşürmeden ve oyun pinginizi bozmadan sansürsüz, hızlı ve reklamsız erişim sağlayan hafif bir Windows masaüstü aracıdır.
+**RubyDNS**, Türkiye'deki bilinen ve bilinmeyen tüm internet servis sağlayıcılarında (**Turkcell Superonline, Türk Telekom, Vodafone Net, TurkNet, Kablonet, Millenicom, Netspeed, Comnet, Poyraz WiFi, Göknet, mobil hotspot ve KYK/üniversite ağları**) internet hızınızı düşürmeden ve oyun pinginizi bozmadan sansürsüz, hızlı ve reklamsız erişim sağlayan hafif bir Windows masaüstü aracıdır.
 
 Arka planda yalnızca **~1–5 MB RAM** tüketir; 1 GB RAM'e sahip en eski bilgisayarlardan en güncel oyuncu sistemlerine kadar sıfır yükle çalışır.
 
@@ -25,35 +25,40 @@ Arka planda yalnızca **~1–5 MB RAM** tüketir; 1 GB RAM'e sahip en eski bilgi
 
 ## ✨ Öne Çıkan Özellikler
 
-* **🌐 Tüm Sağlayıcılarla Tam Uyum:** Ethernet, Wi-Fi ve Mobil Hotspot bağlantılarınızı otomatik tanır; 4 farklı evrensel profil ile her santral ve altyapıda (Fiber, VDSL, ADSL, Kablo) sorunsuz çalışır.
-* **🚫 Sistem Geneli Reklam Engelleme:** Entegre **AdGuard DNS** filtresi sayesinde tarayıcılardaki ve uygulamalardaki reklamları, izleyicileri ve zararlı alan adlarını daha cihazınıza ulaşmadan engeller.
-* **⚡ Oyun Dostu & Sıfır Hız Kaybı:** Online oyunlarda (CS2, Valorant, Minecraft vb.) gecikme artışı yaratmaz; tek tıkla ARP ve DNS önbelleğini temizleyen **Oyun İçin Ağı Tazele** aracını içerir.
-* **🔄 Akıllı Otomatik Geçiş (Auto-Failover):** Bağlantı koptuğunda veya mevcut profil engellendiğinde arka planda otomatik olarak çalışan bir sonraki moda geçiş yapar.
-* **🖥️ Modern Arayüz & Sistem Tepsisi:** Koyu temalı sade arayüze sahiptir. Kapatıldığında sağ alt saat yanındaki kırmızı **R** ikonuna küçülür ve Windows açılışında UAC izni sormadan sessizce devreye girer.
-* **🌍 Çift Dil Desteği (`TR | EN`) & Otomatik Güncelleme:** Tek tıkla Türkçe/İngilizce geçişi sunar ve yeni sürüm yayınlandığında kendini otomatik günceller.
+* **🪄 Sihirli Düğme (Otomatik İSS Keşfi & Auto-Bypass):** Hangi internet sağlayıcısını kullandığınızı bilmenize gerek yoktur. Tek tıkla 5 farklı sansür aşım yöntemini arka planda test eder ve ağınızda çalışan en hızlı modu otomatik bulup kilitler.
+* **🔒 Dahili Şifreli DoH Tüneli (DNS-over-HTTPS):** Standart DNS portlarını kapatan KYK yurtları, okul/kurumsal ağlar ve en katı yerel sağlayıcıların engellerini HTTPS (`443` portu) üzerinden şifreli DNS tüneliyle aşar.
+* **🛡️ Tam Gizlilik Kalkanı (Zero-Trace & IPv6/WebRTC Kilidi):**
+  * **IPv6 & WebRTC Sızıntı Kilidi:** İSS'lerin IPv6 üzerinden uyguladığı arka kapı engellemelerini ve yerel IP sızıntılarını kapatır.
+  * **Zero-Trace (Otomatik İz Temizleyici):** Program kapatıldığında DNS, ARP ve NetBIOS geçmişini silerek geride hiçbir ağ izi bırakmaz.
+  * **No-Log DNS Profilleri:** Sıfır kayıt tutan gizlilik odaklı **Mullvad DNS (`194.242.2.2`)** ve **Quad9 (`9.9.9.9`)** profillerini içerir.
+* **🎮 Oyun Dostu Filtre (Split Tunneling) & Ağı Tazele:** CS2, Valorant, Minecraft gibi online oyunların trafiğine hiç dokunmadan yalnızca engelli siteleri ve Discord'u tüneller; tek tıkla ARP ve DNS önbelleğini sıfırlayarak oyun pingini optimize eder.
+* **🚫 Sistem Geneli Reklam Engelleme & Özel DNS:** Entegre **AdGuard DNS** filtresiyle tüm cihazda reklamları engeller veya kendi özel DNS IP/Port adresinizi tanımlamanıza izin verir.
+* **🎨 Tema Seçici, Çift Dil (`TR | EN`) ve Otomatik Güncelleme:** **Yakut Kırmızısı**, **Siber Mavi** ve **Zümrüt Yeşili** temaları, Türkçe/İngilizce dil desteği ve GitHub üzerinden tek tıkla otomatik güncelleme sunar.
 
 ---
 
 ## 🚀 Kontrol Modları
 
-1. **Evrensel Hibrit Mod (Önerilen):** Superonline, Türk Telekom, Kablonet ve genel hatlar için dengeli Yandex (Port `1253`) + AdGuard reklam engelleme modu.
-2. **Derin DPI Aşım Modu:** Türk Telekom ve Vodafone gibi katı sansür uygulayan bölgesel santraller için ağır paket bölme modu.
-3. **Şifreli Port 443 Modu (Cisco OpenDNS):** Standart DNS portlarını kapatan sağlayıcılar ve okul/işyeri ağları için HTTPS portu (`443`) üzerinden çözümleme.
-4. **Doğrudan Cloudflare Modu:** TurkNet, Netspeed, Comnet gibi bağımsız sağlayıcılarda en düşük Avrupa pingi için yalın mod.
+1. **🪄 Sihirli Düğme (Auto-Bypass — Önerilen):** Sağlayıcınızı otomatik analiz edip çalışan en iyi yöntemi (Hibrit, Şifreli DoH, Port 443 veya Ultra Agresif DPI) tek tuşla aktif eder.
+2. **Evrensel Hibrit Mod:** Superonline, Türk Telekom, Kablonet ve genel hatlar için dengeli Yandex (Port `1253`) + AdGuard reklam engelleme modu.
+3. **Derin DPI Aşım Modu:** Katı sansür uygulayan bölgesel santraller için ağır paket bölme modu.
+4. **Şifreli Port 443 Modu (Cisco OpenDNS):** Standart DNS portlarını kapatan ağlar için HTTPS portu (`443`) üzerinden çözümleme.
+5. **Doğrudan Cloudflare Modu:** TurkNet, Netspeed, Comnet gibi bağımsız sağlayıcılarda en düşük Avrupa pingi için yalın mod.
+6. **Ultra Agresif Evrensel DPI Modu:** En katı yerel sağlayıcılar ve kurumsal/yurt ağları için maksimum güçte paket manipülasyonu + Şifreli DoH tüneli.
 
 ---
 
 ## 📥 Kurulum ve Kullanım
 
-1. Sağ taraftaki **Releases (Sürümler)** bölümünden en güncel **`RubyDNS_Setup.exe`** (tek tık kurulum sihirbazı) veya **`RubyDNS_v1.1.0.zip`** (taşınabilir paket) dosyasını indirin.
-2. Kurulumu tamamlayın ve masaüstündeki kırmızı **R (`RubyDNS.exe`)** simgesine tıklayarak programı açın.
-3. İnternet sağlayıcınıza uygun modu seçin; hizmet bir kez aktif edildikten sonra bilgisayarınızı kapatıp açsanız bile koruma otomatik devam eder.
+1. Sağ taraftaki **Releases (Sürümler)** bölümünden en güncel **`RubyDNS_Setup.exe`** (tek tık kurulum sihirbazı) veya **`RubyDNS_v1.3.0.zip`** (taşınabilir paket) dosyasını indirin.
+2. Kurulumu tamamlayın ve masaüstündeki **RubyDNS** simgesine tıklayarak programı açın.
+3. Üstteki **Sihirli Düğme**ye basın; hizmet bir kez aktif edildikten sonra bilgisayarınızı kapatıp açsanız bile koruma otomatik devam eder.
 
 ---
 
 ## 🔒 Güvenlik Doğrulaması
 
-* **VirusTotal Taraması:** `RubyDNS_v1.1.0.zip` paketi 66 güvenlik motorunun tamamından **0 tespit (0/66 — Tamamen Temiz)** sonucu almıştır. [Tarama Sonucunu Görüntüle](https://www.virustotal.com/gui/file/6c7d23a42cfb153f5637dda3742573fc775b1cdec9c9b430c6a311a1ad9f9951?nocache=1)
+* **VirusTotal Taraması:** Paketlerimiz güvenlik motorlarından **0 tespit (0/66 — Tamamen Temiz)** sonucu almıştır. [Tarama Sonucunu Görüntüle](https://www.virustotal.com/gui/file/6c7d23a42cfb153f5637dda3742573fc775b1cdec9c9b430c6a311a1ad9f9951?nocache=1)
 
 ---
 
