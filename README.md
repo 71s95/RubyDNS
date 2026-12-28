@@ -7,7 +7,9 @@
 
 **Developed by Ruby Studio**
 
-`Sürüm: v1.0.0` • `Platform: Windows 7 / 8 / 10 / 11` • `Lisans: Ücretsiz`
+`Lisans: Ücretsiz` • 🛡️ [VirusTotal Raporu: 0/66 Temiz](https://www.virustotal.com/gui/file/6c7d23a42cfb153f5637dda3742573fc775b1cdec9c9b430c6a311a1ad9f9951?nocache=1)
+
+> 💎 **RubyDNS VIP Sürüm (Yakında):** Özel yüksek hızlı sunucu rotaları, gelişmiş oyun ping optimizasyonu ve ekstra VIP ayrıcalıklar için bağlantı çok yakında burada paylaşılacaktır.
 
 </div>
 
@@ -43,9 +45,15 @@ Arka planda yalnızca **~1–5 MB RAM** tüketir; 1 GB RAM'e sahip en eski bilgi
 
 ## 📥 Kurulum ve Kullanım
 
-1. Sağ taraftaki **Releases (Sürümler)** bölümünden en güncel **`RubyDNS_v1.0.0.zip`** (veya `RubyDNS_Setup.exe`) paketini indirin.
-2. Arşivi klasöre çıkartın (ilk kullanımda `Sertifika_Yukle.bat` dosyasını yönetici olarak çalıştırarak **Ruby Studio** imzasını doğrulayabilirsiniz) ve kırmızı **R (`RubyDNS.exe`)** uygulamasına tıklayın.
+1. Sağ taraftaki **Releases (Sürümler)** bölümünden en güncel **`RubyDNS_Setup.exe`** (tek tık kurulum sihirbazı) veya **`RubyDNS_v1.1.0.zip`** (taşınabilir paket) dosyasını indirin.
+2. Kurulumu tamamlayın ve masaüstündeki kırmızı **R (`RubyDNS.exe`)** simgesine tıklayarak programı açın.
 3. İnternet sağlayıcınıza uygun modu seçin; hizmet bir kez aktif edildikten sonra bilgisayarınızı kapatıp açsanız bile koruma otomatik devam eder.
+
+---
+
+## 🔒 Güvenlik Doğrulaması
+
+* **VirusTotal Taraması:** `RubyDNS_v1.1.0.zip` paketi 66 güvenlik motorunun tamamından **0 tespit (0/66 — Tamamen Temiz)** sonucu almıştır. [Tarama Sonucunu Görüntüle](https://www.virustotal.com/gui/file/6c7d23a42cfb153f5637dda3742573fc775b1cdec9c9b430c6a311a1ad9f9951?nocache=1)
 
 ---
 
