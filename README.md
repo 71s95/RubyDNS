@@ -1,5 +1,7 @@
 <div align="center">
 
+<img width="1672" height="941" alt="RubyDNS Cyber Shield Banner" src="https://github.com/user-attachments/assets/a65c1122-4e54-412e-a8e9-39ab22aedac4" />
+
 # 🛡️ RubyDNS
 ### Windows İçin Hızlı, Reklamsız ve Sansürsüz Evrensel Ağ Kontrol Merkezi
 
@@ -7,7 +9,7 @@
 
 [![Release](https://shields.io)](https://github.com)
 [![Downloads](https://shields.io)](https://github.com)
-[![Platform](https://shields.io)]()
+[![Platform](https://shields.io)](#)
 
 [**📥 Hemen İndir (Son Sürüm)**](https://github.com)
 
@@ -54,3 +56,4 @@ Arka planda yalnızca **~1–5 MB RAM** tüketir; 1 GB RAM'e sahip en eski bilgi
 <div align="center">
   <sub>Developed by <b>Ruby Studio</b> • Copyright © 2026</sub>
 </div>
+<img width="1672" height="941" alt="RubyDNS Cyber Shield Banner" src="https://github.com/user-attachments/assets/8599f89d-7abd-4cdf-aaa4-7c29648d1e18" />
